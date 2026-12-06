@@ -67,6 +67,8 @@ The BERT rerun is optional. It downloads the [pinned public checkpoint](https://
 
 The [capstone report](output/pdf/Capstone_Report.pdf), [original research draft](docs/original-research-draft.pdf), and [original figures](docs/original-results/) are included. Fill the official group ID, approved roster, and institutional sign-off before submission.
 
+The submission materials include the [editable project report](output/submission/CSET400C_Project_Report.docx), [PDF project report](output/submission/CSET400C_Project_Report.pdf), and [viva presentation](output/submission/CSET400C_Viva_Presentation.pptx).
+
 To rebuild the report on Windows, run the commands below. The builder uses Times New Roman by default. On another platform, supply `--fonts` with a directory containing `times.ttf`, `timesbd.ttf`, and `timesi.ttf`. You can supply a dashboard screenshot with `--dashboard-image`.
 
 ```powershell
