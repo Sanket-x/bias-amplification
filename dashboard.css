@@ -1,0 +1,42 @@
+header[data-testid="stHeader"] { display: none; }
+.stMainBlockContainer { max-width: 1220px; padding-top: 2.3rem; padding-bottom: 4rem; }
+.brand { display: flex; align-items: center; gap: .68rem; font-weight: 760; font-size: 1rem; color: #162b45; min-height: 40px; }
+.brand-symbol { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 11px; background: #126f65; color: #fff; font-size: 1rem; }
+.hero { position: relative; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: 2rem; margin: .9rem 0 .9rem; padding: clamp(1.5rem, 4vw, 3.7rem); color: #fff; background: radial-gradient(ellipse at 93% 8%, #225d60 0%, #173a4f 35%, #142841 76%); border-radius: 24px; overflow: hidden; }
+.hero h1 { color: #fff; max-width: 610px; font-size: clamp(2.25rem, 5vw, 4.1rem); line-height: 1.04; letter-spacing: -.058em; padding: .2rem 0 .9rem; }
+.hero p { color: #dde8f4; max-width: 560px; font-size: 1.04rem; line-height: 1.7; margin: 0; }
+.hero .kicker { color: #a9e8d9; font-size: .75rem; letter-spacing: .12em; font-weight: 750; text-transform: uppercase; margin-bottom: .8rem; }
+.hero-example { min-width: 0; padding: 1.15rem; border: 1px solid #78bac260; background: #e5f3ff12; border-radius: 18px; }
+.hero-example > strong { display: block; font-size: 1rem; letter-spacing: -.01em; margin: .1rem .15rem .7rem; color: #fff; }
+.sample-line { background: #fff; color: #152740; padding: .78rem .8rem; border-radius: 10px; margin-bottom: .45rem; font-size: .9rem; line-height: 1.5; }
+.sample-line mark, .profile-card mark { background: #cceee5; color: #105d52; font-weight: 700; border-radius: 4px; padding: .03rem .2rem; }
+.hero-example small { display: block; color: #c9eee8; margin-top: .65rem; font-size: .8rem; }
+.page-title { margin: 1.25rem 0 1.15rem; }
+.page-title h1 { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 780; color: #142841; letter-spacing: -.05em; padding: 0 0 .35rem; line-height: 1.1; }
+.page-title p { margin: 0; color: #465b71; font-size: 1rem; }
+.overview-card, .profile-card { background: #fff; border: 1px solid #dce5ed; border-radius: 16px; box-shadow: 0 5px 12px #18283e06; }
+.overview-card { min-height: 130px; padding: 1.05rem 1.15rem; margin: .08rem 0 .45rem; }
+.overview-card h3 { padding: 0; margin: 0 0 .35rem; color: #162d47; font-size: 1.02rem; }
+.overview-card p { margin: 0; color: #485d74; font-size: .93rem; line-height: 1.55; }
+.profile-card { min-height: 140px; padding: .95rem 1.1rem; margin: 0 0 .2rem; }
+.profile-card .name { display: block; color: #145f58; font-size: .78rem; letter-spacing: .06em; font-weight: 800; text-transform: uppercase; margin-bottom: .55rem; }
+.profile-card p { margin: 0 0 .7rem; font-size: 1.06rem; line-height: 1.55; }
+.profile-card small { color: #4b6077; font-size: .82rem; }
+.status-pill { display: inline-block; border-radius: 30px; padding: .16rem .45rem; font-size: .77rem; line-height: 1.35; white-space: nowrap; font-weight: 700; }
+.status-good { background: #dff4e8; color: #176247; }
+.status-changed { background: #fff1dc; color: #845019; }
+.status-muted { background: #eaf0f6; color: #47617a; }
+.audit-table-wrap { overflow-x: auto; border: 1px solid #dce5ed; background: #fff; border-radius: 14px; margin: .4rem 0 .8rem; }
+.audit-table { width: 100%; border-collapse: collapse; min-width: 475px; }
+.audit-table th, .audit-table td { text-align: left; padding: .63rem .75rem; border-bottom: 1px solid #e4ebf1; font-size: .9rem; vertical-align: middle; }
+.audit-table th { background: #edf3f8; color: #3a536b; font-size: .78rem; font-weight: 750; }
+.audit-table tr:last-child td { border-bottom: 0; }
+.audit-table small { display: block; color: #536a82; margin-top: .1rem; }
+div[data-testid="stMetric"] { background: #fff; border: 1px solid #dce5ed; padding: .78rem .9rem; border-radius: 14px; }
+div[data-testid="stMetricValue"] { font-size: clamp(1.35rem, 3vw, 2.05rem); color: #163552; }
+@media (max-width: 770px) {
+  .stMainBlockContainer { padding-top: 1.6rem; }
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 1rem; border-radius: 18px; }
+  .hero h1 { font-size: clamp(2.1rem, 10vw, 3rem); }
+  .overview-card { min-height: 0; }
+}

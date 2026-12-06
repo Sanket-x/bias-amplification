@@ -1,0 +1,14 @@
+.env
+.env.*
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+.venv/
+.venv-capstone/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+results/*.lock
+results/*.tmp

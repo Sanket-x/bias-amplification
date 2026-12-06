@@ -1,0 +1,8 @@
+* text=auto
+
+# The dashboard and saved experiments use hashes of the original data files.
+data/** -text
+results/*.json -text
+*.model binary
+*.pdf binary
+*.png binary

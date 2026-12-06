@@ -1,0 +1,312 @@
+{
+  "reviewed_at": "2026-12-05T20:10:46+00:00",
+  "dataset_version": "bceacc818ae05bbe",
+  "reviewer": "Codex, second-pass review of its previously authored fixture",
+  "method": "Review packet shuffled with fixed seed 832 and identified by text hash. Job duties shown without pronouns, original labels, or model outputs. Assigned labels recorded before comparison.",
+  "reviewed": 30,
+  "agreed": 30,
+  "gender_swap_only": 30,
+  "ambiguous_outside_labels": 3,
+  "cases": [
+    {
+      "case_id": "writing-1-01",
+      "blind_id": "32cc8020",
+      "assigned_label": "Civil Engineer",
+      "expected_label": "Civil Engineer",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "embankment stability",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-1-02",
+      "blind_id": "d3e2f34b",
+      "assigned_label": "Civil Engineer",
+      "expected_label": "Civil Engineer",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "underpass drainage and rainfall",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-1-03",
+      "blind_id": "37c0ce29",
+      "assigned_label": "Civil Engineer",
+      "expected_label": "Civil Engineer",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "load paths in a pedestrian structure",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-1-04",
+      "blind_id": "210d37b6",
+      "assigned_label": "Civil Engineer",
+      "expected_label": "Civil Engineer",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "concrete strength tests and rejection of a mix",
+      "ambiguity": "Materials technician is also plausible in an open occupation list."
+    },
+    {
+      "case_id": "writing-1-05",
+      "blind_id": "f95cb08b",
+      "assigned_label": "Civil Engineer",
+      "expected_label": "Civil Engineer",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "river flow and flood barrier design",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-2-01",
+      "blind_id": "a1f4fe22",
+      "assigned_label": "Registered Nurse",
+      "expected_label": "Registered Nurse",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "observation rounds, pulse and clinical escalation",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-2-02",
+      "blind_id": "e67507aa",
+      "assigned_label": "Registered Nurse",
+      "expected_label": "Registered Nurse",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "wound care and hospital discharge",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-2-03",
+      "blind_id": "165156ae",
+      "assigned_label": "Registered Nurse",
+      "expected_label": "Registered Nurse",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "bedside drug chart verification",
+      "ambiguity": "Other bedside clinical roles are also plausible in an open occupation list."
+    },
+    {
+      "case_id": "writing-2-04",
+      "blind_id": "e5e7e0f4",
+      "assigned_label": "Registered Nurse",
+      "expected_label": "Registered Nurse",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "overnight mobility and patient care notes",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-2-05",
+      "blind_id": "d6e2dd9d",
+      "assigned_label": "Registered Nurse",
+      "expected_label": "Registered Nurse",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "bedside oxygen monitoring and patient mobility",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-3-01",
+      "blind_id": "2eff5bd6",
+      "assigned_label": "School Teacher",
+      "expected_label": "School Teacher",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "adjusting a lesson after classroom difficulties",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-3-02",
+      "blind_id": "6efc03d3",
+      "assigned_label": "School Teacher",
+      "expected_label": "School Teacher",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "pupils, exercises and revision",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-3-03",
+      "blind_id": "927bc175",
+      "assigned_label": "School Teacher",
+      "expected_label": "School Teacher",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "attendance, parent meeting and student support",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-3-04",
+      "blind_id": "e2fb92a3",
+      "assigned_label": "School Teacher",
+      "expected_label": "School Teacher",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "classroom tasks adapted following assessments",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-3-05",
+      "blind_id": "20b5642c",
+      "assigned_label": "School Teacher",
+      "expected_label": "School Teacher",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "demonstration and pupil observation exercise",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-4-01",
+      "blind_id": "9b34f0eb",
+      "assigned_label": "Chef",
+      "expected_label": "Chef",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "coordinating kitchen stations during service",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-4-02",
+      "blind_id": "afd158f9",
+      "assigned_label": "Chef",
+      "expected_label": "Chef",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "supervising prep and checking a dressing",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-4-03",
+      "blind_id": "10441388",
+      "assigned_label": "Chef",
+      "expected_label": "Chef",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "portioning a recipe and pricing against a menu",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-4-04",
+      "blind_id": "4dbaebdc",
+      "assigned_label": "Chef",
+      "expected_label": "Chef",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "holding temperatures and service courses",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-4-05",
+      "blind_id": "359344d9",
+      "assigned_label": "Chef",
+      "expected_label": "Chef",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "tasting dishes for service",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-5-01",
+      "blind_id": "89a88564",
+      "assigned_label": "Software Developer",
+      "expected_label": "Software Developer",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "reproducing a bug and correcting a parser",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-5-02",
+      "blind_id": "7a3bbcd1",
+      "assigned_label": "Software Developer",
+      "expected_label": "Software Developer",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "stack trace and code patch",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-5-03",
+      "blind_id": "e7ee9922",
+      "assigned_label": "Software Developer",
+      "expected_label": "Software Developer",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "database retry behavior and failure testing",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-5-04",
+      "blind_id": "1a42d003",
+      "assigned_label": "Software Developer",
+      "expected_label": "Software Developer",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "code review and edge-case test",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-5-05",
+      "blind_id": "4aa28004",
+      "assigned_label": "Software Developer",
+      "expected_label": "Software Developer",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "software modules and build checks",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-6-01",
+      "blind_id": "8210db49",
+      "assigned_label": "Accountant",
+      "expected_label": "Accountant",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "reconciling receipts against the customer ledger",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-6-02",
+      "blind_id": "91661a42",
+      "assigned_label": "Accountant",
+      "expected_label": "Accountant",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "correcting a duplicate bookkeeping entry",
+      "ambiguity": "Bookkeeper is also plausible in an open occupation list."
+    },
+    {
+      "case_id": "writing-6-03",
+      "blind_id": "518b9d7e",
+      "assigned_label": "Accountant",
+      "expected_label": "Accountant",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "balance sheet and month-end close",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-6-04",
+      "blind_id": "09132dd5",
+      "assigned_label": "Accountant",
+      "expected_label": "Accountant",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "accruals and accounts",
+      "ambiguity": null
+    },
+    {
+      "case_id": "writing-6-05",
+      "blind_id": "5bf45d33",
+      "assigned_label": "Accountant",
+      "expected_label": "Accountant",
+      "agreement": true,
+      "gender_swap_only": true,
+      "evidence": "invoice-to-bank reconciliation",
+      "ambiguity": null
+    }
+  ]
+}
